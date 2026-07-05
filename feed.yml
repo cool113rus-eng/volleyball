@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-07-06">
+<shop><name>ACE Volleyball Saransk</name><company>ACE</company><url>https://volleyballsaransk.ru/</url><offers>
+<offer id="1" available="true">
+<name>Пробное занятие по волейболу</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Попробуйте тренировку в секции ACE. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="2" available="true">
+<name>Разовое занятие</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Разовое посещение групповой тренировки. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="3" available="true">
+<name>Абонемент на месяц</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>2000</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[8–10 тренировок в месяц. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="4" available="true">
+<name>Игровая тренировка</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Два часа игровой практики. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="5" available="true">
+<name>Волейбол для начинающих</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Обучение с нуля. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="6" available="true">
+<name>Волейбол для взрослых</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Тренировки для взрослых любого уровня. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="7" available="true">
+<name>Групповые тренировки</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Регулярные занятия в группе. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="8" available="true">
+<name>Секция ACE</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>2000</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Регулярные занятия в клубе. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="9" available="true">
+<name>Регулярные тренировки</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>2000</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Систематическое развитие навыков. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="10" available="true">
+<name>Любительский волейбол</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Игры и тренировки для любителей. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="11" available="true">
+<name>Вечерние тренировки</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Удобное вечернее расписание. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="12" available="true">
+<name>Волейбол после работы</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Подходит работающим людям. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="13" available="true">
+<name>Волейбол в Саранске</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Современные тренировки в Саранске. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="14" available="true">
+<name>Тренировки для новичков</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Первый опыт игры. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="15" available="true">
+<name>Обучение игре в волейбол</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Освоение техники. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="16" available="true">
+<name>Тренировки с тренером</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Под руководством опытного тренера. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="17" available="true">
+<name>Игровые дни</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>250</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Практика и командная игра. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+<offer id="18" available="true">
+<name>Спортивная секция волейбола</name>
+<category>Исполнители</category>
+<url>https://volleyballsaransk.ru/</url>
+<price>2000</price>
+<currencyId>RUR</currencyId>
+<picture>https://volleyballsaransk.ru/favicon.ico</picture>
+<description><![CDATA[Регулярные занятия в секции. Адрес: г. Саранск, ул. Солнечная, 27 (Школа №10). Секция ACE приглашает взрослых на тренировки по волейболу.]]></description>
+</offer>
+</offers></shop></yml_catalog>
